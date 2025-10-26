@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">30days</string>
+
+    <string name="actividad1">Leer</string>
+    <string name="descripcion1">Sumergirse en una buena historia proporciona un escape mental que distrae de las preocupaciones diarias y reduce el estrés.</string>
+
+    <string name="actividad2">Correr</string>
+    <string name="descripcion2">Actividades como correr, trotar o andar en bicicleta fortalecen el corazón y mejoran la circulación.</string>
+
+    <string name="actividad3">Comer más potasio</string>
+    <string name="descripcion3">Alimentos como plátanos, aguacates y espinacas ayudan a contrarrestar los efectos negativos del sodio en el cuerpo.</string>
+
+    <string name="actividad4">Moderar el consumo de alcohol</string>
+    <string name="descripcion4">Beber en exceso puede elevar la presión arterial; limitarlo a cantidades moderadas puede ayudar a reducirla.</string>
+
+    <string name="actividad5">Dejar de fumar</string>
+    <string name="descripcion5">Fumar daña los vasos sanguíneos y eleva la presión arterial de forma inmediata y a largo plazo. Dejarlo mejora la salud cardiovascular.</string>
+
+    <string name="actividad6">Dormir adecuadamente</string>
+    <string name="descripcion6">Un descanso de calidad (7-8 horas) es vital para regular las hormonas del estrés, que afectan la presión arterial.</string>
+
+    <string name="actividad7">Manejar el estrés</string>
+    <string name="descripcion7">El estrés crónico mantiene la presión elevada. Técnicas de relajación ayudan a disminuir la tensión.</string>
+
+    <string name="actividad8">Leer</string>
+    <string name="descripcion8">Leer ayuda a despejar la mente de problemas y relajarte, reduciendo el estrés que contribuye a la hipertensión.</string>
+
+    <string name="actividad9">Caminar a paso ligero</string>
+    <string name="descripcion9">Una caminata diaria de 30 minutos es una forma accesible y efectiva de ejercicio aeróbico para controlar la presión.</string>
+
+    <string name="actividad10">Seguir la dieta DASH</string>
+    <string name="descripcion10">Esta dieta (Enfoques Dietéticos para Detener la Hipertensión) es rica en frutas, verduras y lácteos bajos en grasa.</string>
+
+    <string name="actividad11">Perder peso extra</string>
+    <string name="descripcion11">Incluso una pequeña pérdida de peso puede tener un impacto significativo en la reducción de la presión arterial.</string>
+
+    <string name="actividad12">Reducir la cafeína</string>
+    <string name="descripcion12">La cafeína puede causar picos temporales en la presión arterial. Modera el consumo de café, té y refrescos.</string>
+
+    <string name="actividad13">Comer chocolate oscuro</string>
+    <string name="descripcion13">El chocolate con más del 70% de cacao contiene flavonoides que ayudan a dilatar los vasos sanguíneos.</string>
+
+    <string name="actividad14">Consumir bayas (frutos rojos)</string>
+    <string name="descripcion14">Las fresas y arándanos contienen compuestos (antocianinas) que se asocian con una menor presión arterial.</string>
+
+    <string name="actividad15">Practicar la meditación</string>
+    <string name="descripcion15">La meditación mindfulness reduce la actividad del sistema nervioso simpático, ayudando a relajar el cuerpo y las arterias.</string>
+
+    <string name="actividad16">Comer pescado graso</string>
+    <string name="descripcion16">El salmón y la caballa son ricos en Omega-3, ácidos grasos que reducen la inflamación y mejoran la salud del corazón.</string>
+
+    <string name="actividad17">Limitar alimentos procesados</string>
+    <string name="descripcion17">Suelen tener un alto contenido de sodio oculto, azúcares y grasas no saludables que afectan la presión arterial.</string>
+
+    <string name="actividad18">Practicar yoga</string>
+    <string name="descripcion18">El yoga combina posturas, respiración y meditación, siendo excelente para reducir el estrés y mejorar la flexibilidad vascular.</string>
+
+    <string name="actividad19">Monitorear la presión en casa</string>
+    <string name="descripcion19">Llevar un registro ayuda a ver qué cambios de estilo de vida funcionan y a compartir datos precisos con tu médico.</string>
+
+    <string name="actividad20">Reducir el azúcar añadido</string>
+    <string name="descripcion20">El exceso de azúcar contribuye al aumento de peso y a la inflamación, factores que incrementan la presión arterial.</string>
+
+    <string name="actividad21">Comer granos enteros</string>
+    <string name="descripcion21">La avena, el arroz integral y la quinua son ricos en fibra, lo que ayuda a mantener un peso saludable y un corazón sano.</string>
+
+    <string name="actividad22">Beber té de hibisco (jamaica)</string>
+    <string name="descripcion22">Estudios sugieren que el té de hibisco puede tener un efecto diurético natural y ayudar a reducir la presión arterial.</string>
+
+    <string name="actividad23">Ejercicios de respiración profunda</string>
+    <string name="descripcion23">Respirar lenta y profundamente durante unos minutos activa el sistema nervioso parasimpático, que calma el cuerpo.</string>
+
+    <string name="actividad24">Nadar</string>
+    <string name="descripcion24">Es un ejercicio cardiovascular de bajo impacto que trabaja todo el cuerpo y mejora la eficiencia del corazón.</string>
+
+    <string name="actividad25">Escuchar música relajante</string>
+    <string name="descripcion25">La música clásica o instrumental suave puede ayudar a disminuir la frecuencia cardíaca y la presión arterial.</string>
+
+    <string name="actividad26">Controlar el tamaño de la cintura</string>
+    <string name="descripcion26">El exceso de grasa abdominal (grasa visceral) está fuertemente vinculado a un mayor riesgo de hipertensión.</string>
+
+    <string name="actividad27">Comer verduras de hoja verde</string>
+    <string name="descripcion27">Las espinacas, lechugas y acelgas son ricas en nitratos, que el cuerpo usa para relajar los vasos sanguíneos.</string>
+
+    <string name="actividad28">Mantenerse bien hidratado</string>
+    <string name="descripcion28">Beber suficiente agua (evitando bebidas azucaradas) es fundamental para el equilibrio de electrolitos y la salud vascular.</string>
+
+    <string name="actividad29">Entrenamiento de fuerza</string>
+    <string name="descripcion29">Levantar pesas 2-3 veces por semana ayuda a construir músculo, lo que mejora el metabolismo y la salud arterial a largo plazo.</string>
+
+    <string name="actividad30">Pasar tiempo en la naturaleza</string>
+    <string name="descripcion30">Caminar por un parque o bosque (baños de bosque) ha demostrado reducir los niveles de cortisol (hormona del estrés).</string>
+</resources>
